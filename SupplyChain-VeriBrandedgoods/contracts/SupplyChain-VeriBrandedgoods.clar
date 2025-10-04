@@ -276,7 +276,6 @@
         (ok true)
     )
 )
-
 ;; Verify product authenticity
 (define-public (verify-authenticity 
     (product-id uint)

@@ -248,7 +248,6 @@
         (ok true)
     )
 )
-
 ;; Transfer product custody
 (define-public (transfer-product 
     (product-id uint)

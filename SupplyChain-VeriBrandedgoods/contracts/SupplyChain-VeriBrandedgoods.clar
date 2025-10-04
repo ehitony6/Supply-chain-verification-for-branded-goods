@@ -307,7 +307,6 @@
         (ok true)
     )
 )
-
 ;; Quality check
 (define-public (quality-check 
     (product-id uint)

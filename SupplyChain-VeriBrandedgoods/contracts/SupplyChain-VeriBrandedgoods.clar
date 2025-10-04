@@ -205,7 +205,6 @@
         (ok product-id)
     )
 )
-
 ;; Update product status
 (define-public (update-status 
     (product-id uint)

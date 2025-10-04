@@ -154,7 +154,6 @@
         (ok (map-set authorized-verifiers verifier true))
     )
 )
-
 ;; Remove verifier authorization
 (define-public (remove-verifier (verifier principal))
     (begin

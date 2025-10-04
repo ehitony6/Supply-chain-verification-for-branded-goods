@@ -131,7 +131,6 @@
 )
 
 ;; Public Functions
-
 ;; Register a new manufacturer
 (define-public (register-manufacturer (name (string-ascii 100)))
     (begin
